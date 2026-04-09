@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About Me 🐼</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f0fff0;
+            transition: 0.5s;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            width: 60%;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1 id="text">Hi! I'm Aashu 🐼 I love pandas 💖</h1>
+        <button onclick="changeText()">Click Me</button>
+    </div>
+
+    <script>
+        function changeText() {
+            let t = document.getElementById("text");
+            t.innerHTML = "I will never hate pandas 🐼💖";
+        }
+    </script>
+
+</body>
+
+</html>
